@@ -10,18 +10,6 @@ None of this has been checked by an expert yet. Each section ends with its statu
 
 ---
 
-## Beyond infinite temperature: unlocking forbidden Mpemba effects
-
-Rigorous no-Mpemba theorems (Liu, Vu, Chétrite, van Wijland & Hayakawa, arXiv:2606.03445; Ohga, Hayakawa & Ito, arXiv:2410.06623) forbid the effect at every positive temperature. They can break at negative temperature.
-
-- **On a total order the exclusion survives every real temperature.** Covers symmetric single wells, birth–death ladders and mean-field spins.
-- **On a partial order it can break.** A ferromagnet's Gibbs state at T < 0 is an antiferromagnet's, so the FKG property the proofs need fails.
-- **Strong-field Ising and the cooperative 2D Brownian well:** weak effects appear at T < 0 in 17% and 10% of random instances, against 0% at every positive temperature.
-- **The strong effect stays forbidden at every real temperature** inside that class (proof).
-- **Mechanism:** screening, plus an edge of the class where T = −0 looks like T = ∞, which forces a turning point.
-
-Status: proofs plus numerics; full write-up and code in [`no_mpemba_theorems/`](https://github.com/tmjdoherty-dot/mpemba-negative-temperature/blob/main/no_mpemba_theorems/README.md).
-
 ## How far the no-Mpemba theorems reach
 
 - **A reduction theorem.** If every up-set of states is "colder than average" along the hot side, no weak or strong effect is possible. No FKG inequality is needed.
